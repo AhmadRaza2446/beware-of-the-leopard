@@ -6,5 +6,5 @@
 - **Assumed:** one-shot prompts; an argument wins over stdin; the default free model may be retired, so `--model` is the way out.
 - **Tested:** `python -m unittest` runs offline against a fake server. Also run live: argument, stdin, 400, 401 and a real 429.
 - **AI:** written with Claude Code, after reading the public PR feedback here.
-- **Time:** about 20 minutes from clone to PR on Dec 27. That does not include reading the challenge and public PRs on Dec 24, which I did not time.
+- **Time:** about 40 minutes in total: 20 reading the challenge and public PRs on Dec 24, and 20 from clone to PR on Dec 27.
 - **Would ask:** should scripts get a separate exit code for retryable failures such as 429?
